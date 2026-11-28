@@ -1,0 +1,8 @@
+order_id,date,product,qty,unit_price,status
+1001,2026-11-01,coffee beans,2,150,paid
+1002,2026-11-01,MUG,1,90,paid
+1002,2026-11-01,MUG,1,90,paid
+1003,2026-11-02,coffee beans,3,150,cancelled
+1004,2026-11-02,grinder,1,1200,paid
+1005,2026-11-02,mug,abc,90,paid
+1006,2026-11-03,coffee beans,1,150,paid
